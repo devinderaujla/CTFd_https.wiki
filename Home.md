@@ -13,6 +13,9 @@ Make sure sudo git curl docker docker.io docker-compose (1.9 or higher) is insta
    * sudo openssl dhparam -out ./conf/nginx/cert/dhparam.pem 2048
 
 cd ctfd_https
+
 Edit the docker-compose.yml file to change worker number = 4
+
 add random number file: head -c 64 /dev/urandom > .ctfd_secret_key
+
 Now launch: sudo docker-compose -up
